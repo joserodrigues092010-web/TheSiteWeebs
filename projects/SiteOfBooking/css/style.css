@@ -1,0 +1,156 @@
+:root{--bg:#f6f2e9;--ink:#0d2238;--blue:#1b8fd6;--deep:#0b4f8a;--line:#e3ddd0;--card:#fbf9f4;--muted:#63707e}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;letter-spacing:.02em;line-height:1;margin:0}
+h1{font-size:clamp(3.5rem,10vw,7rem)}h2{font-size:2.4rem;margin-bottom:20px}h3{font-size:1.6rem;margin:20px 0 8px}
+.nav{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:10px}
+.brand{font:1.6rem 'Bebas Neue',Impact,sans-serif;color:var(--ink);text-decoration:none;letter-spacing:.04em;white-space:nowrap}
+.menu-toggle{display:none;width:44px;height:44px;padding:8px;border:0;background:transparent;cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:5px}
+.menu-toggle span{display:block;width:24px;height:2.5px;background:var(--ink);transition:all .3s ease;border-radius:2px}
+.menu-toggle.active span:nth-child(1){transform:rotate(45deg) translate(10px,10px)}
+.menu-toggle.active span:nth-child(2){opacity:0}
+.menu-toggle.active span:nth-child(3){transform:rotate(-45deg) translate(7px,-7px)}
+nav{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;flex-wrap:wrap}
+nav a{white-space:nowrap;padding:8px 14px;border-radius:8px;background:var(--blue);color:#fff;text-decoration:none;font-size:.9rem;transition:background .2s}
+nav a:hover{background:var(--deep)}
+nav a.active{background:var(--deep);box-shadow:0 0 0 2px rgba(11,79,138,.3)}
+nav a.cta{background:var(--deep)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.hero{padding:0 0 40px}
+.photo{position:relative;border-radius:0 0 28px 28px;background:linear-gradient(135deg,#0a3a63,#1b8fd6 55%,#7cc8ee);display:grid;place-items:end start;color:#ffffffcc;overflow:hidden}
+.photo span{padding:16px 20px;font-size:.85rem}
+.ph-hero{height:min(46vh,420px);margin:0 -24px 36px}
+.sub{font-size:1.25rem;color:var(--muted);margin:10px 0 28px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 14px;text-align:center;display:flex;flex-direction:column;gap:4px}
+.card.left{text-align:left;padding:16px 20px}
+.card small{color:var(--muted);font-size:.8rem}.card b{font:1.7rem 'Bebas Neue',Impact,sans-serif;letter-spacing:.03em}
+.panel{background:#fff;border:1px solid var(--line);border-radius:22px;padding:clamp(20px,4vw,44px);margin-bottom:28px}
+.grid4{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+.lead{margin:0 0 16px;max-width:70ch}.muted{color:var(--muted);font-size:.9rem}
+.ph-plan{height:220px;border-radius:14px;margin-top:20px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.gallery .photo{height:190px;border-radius:14px}
+.ph-1{filter:hue-rotate(15deg)}.ph-2{filter:hue-rotate(-15deg)}.ph-3{filter:saturate(.7)}.ph-4{filter:hue-rotate(25deg)}.ph-5{filter:brightness(.9)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:0}
+.chips li{padding:9px 16px;border:1px solid var(--line);border-radius:999px;background:var(--card)}
+.sports-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:16px}
+.sport-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;text-align:center;display:flex;flex-direction:column;gap:10px;align-items:center;transition:all .3s ease}
+.sport-card:hover{background:#fff;border-color:var(--blue);box-shadow:0 6px 16px rgba(27,143,214,.15);transform:translateY(-2px)}
+.sport-icon{font-size:2.4rem;line-height:1}
+.sport-card strong{font:1.1rem 'Bebas Neue',Impact,sans-serif;letter-spacing:.02em;color:var(--ink)}
+.sport-card small{color:var(--muted);font-size:.8rem;line-height:1.4}
+table{width:100%;border-collapse:collapse;margin-bottom:10px}td{padding:10px 0;border-top:1px solid var(--line)}td:last-child{text-align:right;font-weight:600}
+form{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+label{display:flex;flex-direction:column;gap:6px;font-weight:500;font-size:.92rem}.full{grid-column:1/-1}
+input,select,textarea{font:inherit;padding:12px 14px;border:1px solid #cfc8b8;border-radius:10px;background:#fff;color:var(--ink)}
+.hp{position:absolute;left:-9999px}
+button.cta{background:var(--blue);color:#fff;border:0;border-radius:10px;padding:14px;font:600 1rem Inter,sans-serif;cursor:pointer;transition:background .2s}
+button.cta:hover{background:var(--deep)}
+#msg{margin:0;min-height:1.5em}.ok{color:#117a3d}.bad{color:#b3261e}
+.btn-top{display:none;position:fixed;bottom:20px;right:20px;width:50px;height:50px;border-radius:50%;background:var(--blue);color:#fff;border:0;font-size:1.5rem;cursor:pointer;box-shadow:0 4px 12px rgba(0,0,0,.2);transition:all .3s;z-index:9}
+.btn-top:hover{background:var(--deep);transform:translateY(-3px);box-shadow:0 6px 16px rgba(0,0,0,.3)}
+.btn-top.visible{display:flex;align-items:center;justify-content:center}
+footer{padding-block:30px 50px;text-align:center;position:relative}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.hero-img{display:block;width:calc(100% + 48px);margin:0 -24px 36px;height:auto;object-fit:cover;border-radius:0 0 28px 28px;filter:brightness(1.02) contrast(1.1) saturate(1.08) blur(0.2px);-webkit-font-smoothing:antialiased;-webkit-backface-visibility:hidden;image-rendering:auto}
+.plan{display:block;width:100%;margin-top:20px;border-radius:14px;background:#000}
+.price-img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;margin-bottom:14px;box-shadow:0 8px 24px rgba(0,0,0,.12);border:1px solid rgba(27,143,214,.1);transition:transform .3s ease,box-shadow .3s ease;filter:brightness(1.05) contrast(1.1) saturate(1.15) blur(0.3px);-webkit-font-smoothing:antialiased;-webkit-backface-visibility:hidden;image-rendering:auto}
+.price-img:hover{transform:translateY(-2px);box-shadow:0 12px 32px rgba(27,143,214,.2)}
+.gallery button{padding:0;border:0;border-radius:14px;overflow:hidden;cursor:zoom-in;background:var(--line);transition:transform .3s ease,box-shadow .3s ease}
+.gallery button img{width:100%;height:auto;object-fit:cover;display:block;transition:transform .4s;filter:brightness(0.98) contrast(1.08) saturate(1.1) blur(0.2px);-webkit-font-smoothing:antialiased;-webkit-backface-visibility:hidden;image-rendering:auto}
+.gallery button:hover{transform:translateY(-3px);box-shadow:0 8px 20px rgba(0,0,0,.15)}
+.gallery button:hover img{transform:scale(1.04);filter:brightness(1.02) contrast(1.12) saturate(1.2)}
+dialog{border:0;padding:0;background:transparent;max-width:94vw}
+dialog::backdrop{background:rgba(5,15,28,.85)}
+dialog img{display:block;max-width:94vw;max-height:90vh;border-radius:12px}
+.crew{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin-bottom:8px}
+.card.person{flex-direction:row;align-items:center;gap:16px}
+.person img{width:96px;height:96px;flex:none;border-radius:50%;object-fit:cover;object-position:50% 22%;border:3px solid #fff;box-shadow:0 0 0 1px var(--line)}
+.person span{color:var(--deep);font-weight:500}.person small{line-height:1.5}
+@media(prefers-reduced-motion:reduce){.gallery button img{transition:none}}
+
+@media(max-width:768px){
+  html{scroll-padding-top:70px}
+  .wrap{padding:0 16px}
+  h1{font-size:clamp(2.5rem,8vw,4rem)}
+  h2{font-size:1.8rem;margin-bottom:16px}
+  h3{font-size:1.3rem}
+  .nav .wrap{padding-block:8px}
+  .brand{font-size:1.3rem}
+  .menu-toggle{display:flex}
+  nav{position:absolute;top:100%;left:0;right:0;flex-direction:column;background:var(--bg);border-bottom:1px solid var(--line);max-height:0;overflow:hidden;transition:max-height .3s ease;z-index:9}
+  nav.open{max-height:400px;overflow-y:auto}
+  nav a{width:100%;padding:12px 16px;text-align:left;border-radius:0;border-bottom:1px solid var(--line)}
+  nav a:last-child{border-bottom:0}
+  .hero-img{margin:0 -16px 24px;height:min(50vh,360px)}
+  .stats{grid-template-columns:repeat(auto-fit,minmax(100px,1fr));gap:10px}
+  .card{padding:14px 10px;font-size:.9rem}
+  .card b{font-size:1.3rem}
+  .card.left{padding:12px 14px}
+  .panel{padding:clamp(16px,3vw,28px);margin-bottom:20px;border-radius:16px}
+  .grid4{grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+  .grid2{grid-template-columns:1fr;gap:14px}
+  .gallery{grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}
+  .gallery .photo{height:140px}
+  .gallery button img{height:140px}
+  .chips li{padding:7px 12px;font-size:.85rem}
+  .crew{grid-template-columns:1fr}
+  .card.person{flex-direction:column;text-align:center}
+  .person img{width:80px;height:80px}
+  .sports-grid{grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:12px}
+  .sport-card{padding:14px}
+  .sport-icon{font-size:1.8rem}
+  .sport-card strong{font-size:1rem}
+  .price-img{height:160px}
+  form{grid-template-columns:1fr}
+  input,select,textarea{padding:10px 12px;font-size:16px}
+  button.cta{padding:12px;font-size:.95rem}
+  table{font-size:.85rem}
+  td{padding:8px 0}
+  footer{padding-block:20px 30px}
+}
+
+@media(max-width:480px){
+  .wrap{padding:0 12px}
+  h1{font-size:clamp(2rem,7vw,3rem)}
+  h2{font-size:1.5rem;margin-bottom:12px}
+  h3{font-size:1.1rem}
+  .brand{font-size:1.1rem}
+  .nav .wrap{gap:8px}
+  nav a{padding:10px 12px;font-size:.85rem}
+  .hero-img{margin:0 -12px 20px;height:min(45vh,280px)}
+  .sub{font-size:1rem;margin:8px 0 20px}
+  .stats{grid-template-columns:repeat(2,1fr);gap:8px}
+  .card{padding:12px 8px;gap:2px}
+  .card small{font-size:.75rem}
+  .card b{font-size:1.1rem}
+  .panel{padding:clamp(12px,3vw,20px);margin-bottom:16px}
+  .grid4{grid-template-columns:1fr;gap:8px}
+  .gallery{grid-template-columns:repeat(2,1fr);gap:6px}
+  .gallery .photo{height:120px}
+  .gallery button img{height:120px}
+  .chips{gap:6px}
+  .chips li{padding:6px 10px;font-size:.8rem}
+  .sports-grid{grid-template-columns:repeat(2,1fr);gap:10px}
+  .sport-card{padding:12px}
+  .sport-icon{font-size:1.6rem}
+  .sport-card strong{font-size:.95rem}
+  .sport-card small{font-size:.75rem}
+  .crew{gap:10px}
+  .person img{width:70px;height:70px}
+  .card.left{padding:10px 12px}
+  .price-img{height:120px}
+  form{gap:12px}
+  input,select,textarea{padding:10px;font-size:16px}
+  .lead{font-size:.95rem}
+  .muted{font-size:.85rem}
+  button.cta{padding:11px;font-size:.9rem}
+  table{font-size:.8rem}
+  td{padding:6px 0}
+  .btn-top{width:44px;height:44px;bottom:16px;right:16px;font-size:1.2rem}
+}

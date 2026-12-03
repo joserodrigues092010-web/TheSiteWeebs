@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#101010"/>
+  <rect x="1" y="1" width="62" height="62" rx="13" fill="none" stroke="#363636" stroke-width="2"/>
+  <path d="M12 17H9v30h3m40-30h3v30h-3" fill="none" stroke="#666" stroke-linecap="round" stroke-width="2"/>
+  <text x="15" y="39" fill="#f5f5f5" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="-1.5">TS</text>
+  <text x="36" y="39" fill="#aeb8c8" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="-1.5">W</text>
+</svg>
